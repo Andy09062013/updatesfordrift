@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "notes": "Drift Linux 0.6.5 adds a signed update manager, a signed offline archive, Surface opt-in support and recovery options.\n",
+  "packages": [
+    {
+      "name": "drift-desktop",
+      "version": "0.6.5",
+      "size": 38392,
+      "sha256": "8edf25f2b096f029fcf51134fbfbf513733a20615cc4db9ce428745e226559dc"
+    }
+  ]
+}
